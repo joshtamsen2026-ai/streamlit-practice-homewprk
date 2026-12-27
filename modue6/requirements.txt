@@ -1,0 +1,6 @@
+# Needed to run the app
+streamlit>=1.52
+pandas
+
+# Type stubs, so code editors can check the pandas code
+pandas-stubs
